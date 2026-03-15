@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		65C6712D2F671F9D00546E5B /* ElegantAPI in Frameworks */ = {isa = PBXBuildFile; productRef = 65C6712C2F671F9D00546E5B /* ElegantAPI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		65C670D32F67197200546E5B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				65C6712D2F671F9D00546E5B /* ElegantAPI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = Vidhi;
 			packageProductDependencies = (
+				65C6712C2F671F9D00546E5B /* ElegantAPI */,
 			);
 			productName = Vidhi;
 			productReference = 65C670C52F67196F00546E5B /* Vidhi.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 65C670BC2F67196F00546E5B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				65C6712B2F671F9D00546E5B /* XCRemoteSwiftPackageReference "ElegantAPI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 65C670C62F67196F00546E5B /* Products */;
 			projectDirPath = "";
@@ -395,6 +404,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NWJALMT777;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -426,6 +436,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NWJALMT777;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -570,6 +581,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		65C6712B2F671F9D00546E5B /* XCRemoteSwiftPackageReference "ElegantAPI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/DominatorVbN/ElegantAPI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		65C6712C2F671F9D00546E5B /* ElegantAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65C6712B2F671F9D00546E5B /* XCRemoteSwiftPackageReference "ElegantAPI" */;
+			productName = ElegantAPI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 65C670BD2F67196F00546E5B /* Project object */;
 }

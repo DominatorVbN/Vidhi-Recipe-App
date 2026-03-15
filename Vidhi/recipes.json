@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "63167b6a-91d1-4e53-bb7b-45f46ec8dfbe",
+    "title": "Classic Margherita Pizza",
+    "description": "Authentic Italian pizza with fresh mozzarella, basil, and tomato sauce",
+    "imageName": "fork.knife",
+    "servings": 4,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": false,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "789e2330-e9c2-4b3b-b344-ca68391df5a5",
+        "name": "Pizza dough",
+        "quantity": 1,
+        "unit": "ball",
+        "notes": "store-bought or homemade"
+      },
+      {
+        "id": "9f9664ca-e7c1-42fc-ba82-a569ed1e9233",
+        "name": "Tomato sauce",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": null
+      },
+      {
+        "id": "c547a5b4-2b2c-47b4-9929-08ab4bf9b31f",
+        "name": "Fresh mozzarella",
+        "quantity": 200,
+        "unit": "grams",
+        "notes": "sliced"
+      },
+      {
+        "id": "9a9f2c4f-fd34-4fe3-83ed-0b53448e57ab",
+        "name": "Fresh basil leaves",
+        "quantity": 10,
+        "unit": "leaves",
+        "notes": null
+      },
+      {
+        "id": "df6fdfed-3ad7-4c5f-ac23-06cabe66984d",
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": null
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Preheat oven to 475\u00b0F (245\u00b0C) with a pizza stone if available",
+        "durationMinutes": 10
+      },
+      {
+        "stepNumber": 2,
+        "description": "Roll out pizza dough into a 12-inch circle",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 3,
+        "description": "Spread tomato sauce evenly, leaving a 1-inch border",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 4,
+        "description": "Add mozzarella slices and drizzle with olive oil",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 5,
+        "description": "Bake for 12-15 minutes until crust is golden and cheese is bubbly",
+        "durationMinutes": 15
+      },
+      {
+        "stepNumber": 6,
+        "description": "Top with fresh basil leaves and serve immediately",
+        "durationMinutes": 1
+      }
+    ],
+    "tags": [
+      "italian",
+      "dinner",
+      "quick"
+    ],
+    "createdAt": "2026-01-15T10:30:00Z",
+    "updatedAt": "2026-02-20T14:45:00Z"
+  },
+  {
+    "id": "f3a29868-4469-4ae4-a64e-3482f3000e4f",
+    "title": "Palak Paneer",
+    "description": "Creamy Indian spinach curry with cottage cheese cubes",
+    "imageName": "flame",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "f33caf51-bbc2-48f6-be3f-726fdee398f1",
+        "name": "Spinach",
+        "quantity": 500,
+        "unit": "grams",
+        "notes": "fresh, washed"
+      },
+      {
+        "id": "258de97a-30e5-411f-9ab3-845d7bbbddbb",
+        "name": "Paneer",
+        "quantity": 250,
+        "unit": "grams",
+        "notes": "cubed"
+      },
+      {
+        "id": "b6db5fd3-875e-4b3e-9d73-81425e013934",
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "finely chopped"
+      },
+      {
+        "id": "259a095d-bd7f-4b7f-9ea5-f5dad2afb190",
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "pureed"
+      },
+      {
+        "id": "8f480dd7-6c56-440b-9e3c-f9e7c609ea1d",
+        "name": "Ginger-garlic paste",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": null
+      },
+      {
+        "id": "b7703571-e639-4a6b-bc9f-5ca7967fa839",
+        "name": "Garam masala",
+        "quantity": 1,
+        "unit": "teaspoon",
+        "notes": null
+      },
+      {
+        "id": "78b7c5e4-1d79-46ef-99ac-6504a79638c2",
+        "name": "Cream",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "heavy cream"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Blanch spinach in boiling water for 2 minutes, then puree",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Saut\u00e9 onions until golden, add ginger-garlic paste",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 3,
+        "description": "Add tomato puree and cook until oil separates",
+        "durationMinutes": 7
+      },
+      {
+        "stepNumber": 4,
+        "description": "Mix in spinach puree and spices, simmer for 5 minutes",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 5,
+        "description": "Add paneer cubes and cream, cook for 3 minutes",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 6,
+        "description": "Garnish with cream swirl and serve with naan or rice",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "indian",
+      "curry",
+      "dinner"
+    ],
+    "createdAt": "2026-01-20T09:15:00Z",
+    "updatedAt": "2026-02-18T11:30:00Z"
+  },
+  {
+    "id": "4885e019-3db7-4044-b226-c6162b00c633",
+    "title": "Greek Salad",
+    "description": "Fresh Mediterranean salad with feta cheese and olives",
+    "imageName": "leaf",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "5d19f6f1-1252-4df5-9175-eeab65ce63c9",
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "diced"
+      },
+      {
+        "id": "11160a12-38ae-46ef-b985-be7fcfa112d9",
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "medium",
+        "notes": "cut into wedges"
+      },
+      {
+        "id": "4cfad461-0229-4947-8432-f5cc60f3cc60",
+        "name": "Red onion",
+        "quantity": 0.5,
+        "unit": "small",
+        "notes": "thinly sliced"
+      },
+      {
+        "id": "2bda4f36-e614-433b-beae-1d97a2b1855a",
+        "name": "Feta cheese",
+        "quantity": 150,
+        "unit": "grams",
+        "notes": "crumbled"
+      },
+      {
+        "id": "29ab81c9-927d-401c-a068-7cf46bf93987",
+        "name": "Kalamata olives",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "pitted"
+      },
+      {
+        "id": "e21cb5e4-19c4-4bdd-8b8f-86657ae3d21d",
+        "name": "Olive oil",
+        "quantity": 3,
+        "unit": "tablespoons",
+        "notes": "extra virgin"
+      },
+      {
+        "id": "9663658e-fe50-49af-b741-8b416e9b3e28",
+        "name": "Lemon juice",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": "fresh"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Combine cucumber, tomatoes, and onion in a large bowl",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Add olives and feta cheese",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 3,
+        "description": "Whisk together olive oil and lemon juice",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 4,
+        "description": "Drizzle dressing over salad and toss gently",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 5,
+        "description": "Season with oregano, salt, and pepper to taste",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "salad",
+      "greek",
+      "healthy",
+      "quick"
+    ],
+    "createdAt": "2026-02-01T14:20:00Z",
+    "updatedAt": "2026-02-01T14:20:00Z"
+  },
+  {
+    "id": "7abd0fc1-f7be-488d-b992-99d90728cf35",
+    "title": "Creamy Tomato Soup",
+    "description": "Velvety smooth tomato soup with a hint of basil",
+    "imageName": "mug",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "8de51827-cbd4-45ed-8018-8063cda59676",
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "kg",
+        "notes": "fresh or canned"
+      },
+      {
+        "id": "52b5950e-0ef8-46cc-899f-dcb0d68ad254",
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "notes": "chopped"
+      },
+      {
+        "id": "131f4d8a-f5ef-4e8f-814c-8a67e79db271",
+        "name": "Garlic cloves",
+        "quantity": 3,
+        "unit": "cloves",
+        "notes": "minced"
+      },
+      {
+        "id": "b31d3ce2-2729-4875-b7ba-36b678359d89",
+        "name": "Vegetable stock",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": null
+      },
+      {
+        "id": "fbca9fe7-e9c4-44fc-bbf1-ebde5b2d8309",
+        "name": "Heavy cream",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": null
+      },
+      {
+        "id": "29229834-e77d-4c71-b885-7b82f3c5e73f",
+        "name": "Fresh basil",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "chopped"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Saut\u00e9 onions and garlic in olive oil until softened",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Add tomatoes and vegetable stock, bring to boil",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 3,
+        "description": "Simmer for 20 minutes until tomatoes break down",
+        "durationMinutes": 20
+      },
+      {
+        "stepNumber": 4,
+        "description": "Blend soup until smooth using an immersion blender",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 5,
+        "description": "Stir in cream and basil, season with salt and pepper",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 6,
+        "description": "Serve hot with crusty bread or grilled cheese",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "soup",
+      "comfort food",
+      "lunch"
+    ],
+    "createdAt": "2026-01-25T16:45:00Z",
+    "updatedAt": "2026-02-10T10:15:00Z"
+  },
+  {
+    "id": "9d42a69a-e5cc-4e60-942d-301b936fe233",
+    "title": "Avocado Toast with Poached Egg",
+    "description": "Trendy breakfast with creamy avocado and perfectly poached egg",
+    "imageName": "sunrise",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": false,
+      "isDairyFree": true
+    },
+    "ingredients": [
+      {
+        "id": "fd555f10-8c92-466d-966c-6dea166e3165",
+        "name": "Sourdough bread",
+        "quantity": 4,
+        "unit": "slices",
+        "notes": "thick cut"
+      },
+      {
+        "id": "35ed4404-fa4d-4ee8-8e8f-9e6ef5190db8",
+        "name": "Avocados",
+        "quantity": 2,
+        "unit": "ripe",
+        "notes": null
+      },
+      {
+        "id": "f77cc640-0700-43ac-ad87-c10a5df726e8",
+        "name": "Eggs",
+        "quantity": 4,
+        "unit": "large",
+        "notes": "fresh"
+      },
+      {
+        "id": "07d336c7-97b5-4594-ae6c-451971cdbe37",
+        "name": "Lemon juice",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": null
+      },
+      {
+        "id": "0cb82eeb-00c2-4458-879b-1a76fa97bbde",
+        "name": "Red pepper flakes",
+        "quantity": 0.5,
+        "unit": "teaspoon",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Toast bread slices until golden brown",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 2,
+        "description": "Mash avocados with lemon juice, salt, and pepper",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 3,
+        "description": "Bring a pot of water to gentle simmer for poaching eggs",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 4,
+        "description": "Poach eggs for 3-4 minutes until whites are set",
+        "durationMinutes": 4
+      },
+      {
+        "stepNumber": 5,
+        "description": "Spread avocado mixture on toast, top with poached egg",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 6,
+        "description": "Garnish with red pepper flakes and serve immediately",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "breakfast",
+      "healthy",
+      "quick",
+      "trendy"
+    ],
+    "createdAt": "2026-02-05T08:00:00Z",
+    "updatedAt": "2026-02-15T09:30:00Z"
+  },
+  {
+    "id": "3c0b96cf-d971-4e16-a948-80574656c93e",
+    "title": "Chocolate Lava Cake",
+    "description": "Decadent individual chocolate cakes with molten centers",
+    "imageName": "birthday.cake",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 12,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": false,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "20c40c7f-7be7-4887-80f9-0a33c6174a22",
+        "name": "Dark chocolate",
+        "quantity": 150,
+        "unit": "grams",
+        "notes": "70% cocoa"
+      },
+      {
+        "id": "eeba6b5d-963d-464e-a369-87df8d9d24ab",
+        "name": "Butter",
+        "quantity": 100,
+        "unit": "grams",
+        "notes": "plus extra for greasing"
+      },
+      {
+        "id": "288d66d7-f628-4fe8-bbb6-d96a22c6864f",
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "large",
+        "notes": null
+      },
+      {
+        "id": "aca5c843-3c48-4b2e-bdbd-3c54702f2a27",
+        "name": "Egg yolks",
+        "quantity": 2,
+        "unit": "large",
+        "notes": null
+      },
+      {
+        "id": "25e91513-52e9-4c29-a084-34e7a1e83a75",
+        "name": "Sugar",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "plus extra for dusting"
+      },
+      {
+        "id": "7a5e9989-f89f-48cd-82f2-433123df8030",
+        "name": "All-purpose flour",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": null
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Preheat oven to 425\u00b0F (220\u00b0C). Butter and dust 4 ramekins",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Melt chocolate and butter together until smooth",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 3,
+        "description": "Whisk eggs, egg yolks, and sugar until thick and pale",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 4,
+        "description": "Fold melted chocolate into egg mixture, then add flour",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 5,
+        "description": "Divide batter among ramekins and bake for 12 minutes",
+        "durationMinutes": 12
+      },
+      {
+        "stepNumber": 6,
+        "description": "Let cool for 1 minute, invert onto plates, serve with ice cream",
+        "durationMinutes": 2
+      }
+    ],
+    "tags": [
+      "dessert",
+      "chocolate",
+      "special occasion"
+    ],
+    "createdAt": "2026-01-18T19:30:00Z",
+    "updatedAt": "2026-02-22T20:00:00Z"
+  },
+  {
+    "id": "b45b16c0-d6f8-437c-b6bb-96ae46ecdd79",
+    "title": "Pad Thai",
+    "description": "Classic Thai stir-fried noodles with tamarind sauce and peanuts",
+    "imageName": "takeoutbag.and.cup.and.straw",
+    "servings": 4,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "dietary": {
+      "isVegetarian": false,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": true
+    },
+    "ingredients": [
+      {
+        "id": "a0ad717d-ea62-4311-899b-ba6ad66025b0",
+        "name": "Rice noodles",
+        "quantity": 250,
+        "unit": "grams",
+        "notes": "flat, medium width"
+      },
+      {
+        "id": "680b3530-7523-45f8-8b15-b6aae3bd4ce6",
+        "name": "Shrimp",
+        "quantity": 300,
+        "unit": "grams",
+        "notes": "peeled and deveined"
+      },
+      {
+        "id": "2ebc1097-86ca-4bd0-be25-43cefa33420b",
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "large",
+        "notes": "beaten"
+      },
+      {
+        "id": "f08be5d4-e7f4-43c2-97f9-04bf2a5b0245",
+        "name": "Tamarind paste",
+        "quantity": 3,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "4fdc5988-91f2-4a7e-a41b-75590386f4ca",
+        "name": "Fish sauce",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "12599610-2fa3-4cff-8dc8-408092d86790",
+        "name": "Bean sprouts",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": null
+      },
+      {
+        "id": "dd597a34-520d-4e86-b496-fdc0a7e3aa63",
+        "name": "Roasted peanuts",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "crushed"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Soak rice noodles in warm water for 30 minutes, drain",
+        "durationMinutes": null
+      },
+      {
+        "stepNumber": 2,
+        "description": "Mix tamarind paste, fish sauce, and sugar for sauce",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 3,
+        "description": "Stir-fry shrimp in hot wok until pink, set aside",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 4,
+        "description": "Scramble eggs in wok, add noodles and sauce",
+        "durationMinutes": 4
+      },
+      {
+        "stepNumber": 5,
+        "description": "Toss in shrimp and bean sprouts, cook for 2 minutes",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 6,
+        "description": "Serve topped with peanuts, lime wedges, and cilantro",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "thai",
+      "asian",
+      "noodles",
+      "dinner"
+    ],
+    "createdAt": "2026-02-08T12:00:00Z",
+    "updatedAt": "2026-02-19T13:15:00Z"
+  },
+  {
+    "id": "ea18ea7f-4b00-4f38-8284-b52e9122943e",
+    "title": "Chicken Tacos",
+    "description": "Spicy grilled chicken tacos with fresh toppings",
+    "imageName": "sun.max",
+    "servings": 4,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "dietary": {
+      "isVegetarian": false,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "b354202f-bdfa-4b5b-b7a0-762341dbcc69",
+        "name": "Chicken breast",
+        "quantity": 500,
+        "unit": "grams",
+        "notes": "boneless, skinless"
+      },
+      {
+        "id": "5abaef25-50d5-46e9-9a2e-f47e2f30d46e",
+        "name": "Corn tortillas",
+        "quantity": 12,
+        "unit": "small",
+        "notes": null
+      },
+      {
+        "id": "fb839970-452d-48a9-8b52-c7d3bf74867c",
+        "name": "Lime",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "juiced"
+      },
+      {
+        "id": "005546ca-bb64-4b1b-bfbc-daf9691154ad",
+        "name": "Chili powder",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": null
+      },
+      {
+        "id": "aa0e26fd-e4d8-4510-add3-4db8b83caf7e",
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "teaspoon",
+        "notes": null
+      },
+      {
+        "id": "216d6f45-c801-4bb2-91c7-7be5562ca4ba",
+        "name": "Cilantro",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "chopped"
+      },
+      {
+        "id": "5ac186c5-fdd8-431d-aead-74597a11fdaa",
+        "name": "Sour cream",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for topping"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Marinate chicken with lime juice, chili powder, and cumin for 15 minutes",
+        "durationMinutes": 15
+      },
+      {
+        "stepNumber": 2,
+        "description": "Grill chicken over medium-high heat for 6-7 minutes per side",
+        "durationMinutes": 14
+      },
+      {
+        "stepNumber": 3,
+        "description": "Let chicken rest for 5 minutes, then slice thinly",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 4,
+        "description": "Warm tortillas on grill or in dry skillet",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 5,
+        "description": "Assemble tacos with chicken, cilantro, and sour cream",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 6,
+        "description": "Serve with lime wedges and your favorite salsa",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "mexican",
+      "dinner",
+      "protein-rich"
+    ],
+    "createdAt": "2026-02-12T17:30:00Z",
+    "updatedAt": "2026-02-23T18:00:00Z"
+  },
+  {
+    "id": "1655812b-61b0-4602-825d-14652d1e3ab3",
+    "title": "Grilled Salmon with Lemon",
+    "description": "Perfectly grilled salmon fillet with herb butter and lemon",
+    "imageName": "fish",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "dietary": {
+      "isVegetarian": false,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "2bb4931c-3722-4879-8293-cd3e3a2ac23c",
+        "name": "Salmon fillets",
+        "quantity": 2,
+        "unit": "pieces",
+        "notes": "6 oz each, skin-on"
+      },
+      {
+        "id": "d541af81-5e32-4a40-91da-694eed7f61f2",
+        "name": "Butter",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": "softened"
+      },
+      {
+        "id": "256d2d49-ffe6-4a6f-babb-fb9b3e88e470",
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "zested and juiced"
+      },
+      {
+        "id": "210a7b44-aa80-4b80-894e-99222425257b",
+        "name": "Fresh dill",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": "chopped"
+      },
+      {
+        "id": "d604a1de-f498-42c5-a116-ddf83af4b166",
+        "name": "Garlic",
+        "quantity": 1,
+        "unit": "clove",
+        "notes": "minced"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Mix butter with lemon zest, dill, and garlic",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 2,
+        "description": "Preheat grill to medium-high heat",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 3,
+        "description": "Season salmon with salt and pepper",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 4,
+        "description": "Grill salmon skin-side down for 6 minutes",
+        "durationMinutes": 6
+      },
+      {
+        "stepNumber": 5,
+        "description": "Flip and grill for another 4-6 minutes until cooked through",
+        "durationMinutes": 6
+      },
+      {
+        "stepNumber": 6,
+        "description": "Top with herb butter and lemon juice before serving",
+        "durationMinutes": 1
+      }
+    ],
+    "tags": [
+      "seafood",
+      "healthy",
+      "dinner",
+      "quick"
+    ],
+    "createdAt": "2026-02-14T18:45:00Z",
+    "updatedAt": "2026-02-14T18:45:00Z"
+  },
+  {
+    "id": "f7967e74-046f-4ce6-9337-deef6ee93786",
+    "title": "Quinoa Buddha Bowl",
+    "description": "Nutritious grain bowl with roasted vegetables and tahini dressing",
+    "imageName": "carrot",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": true,
+      "isGlutenFree": true,
+      "isDairyFree": true
+    },
+    "ingredients": [
+      {
+        "id": "8269501c-62c6-4bbd-96a1-a7df5d4ed219",
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "uncooked"
+      },
+      {
+        "id": "b4030f82-0c33-4f7c-8def-e4a3161e307e",
+        "name": "Sweet potato",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "cubed"
+      },
+      {
+        "id": "5315f511-cdb8-498b-bd09-166890c52928",
+        "name": "Chickpeas",
+        "quantity": 1,
+        "unit": "can",
+        "notes": "15 oz, drained"
+      },
+      {
+        "id": "0c754747-7107-48ef-ae3c-654d2b7bcc14",
+        "name": "Kale",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "chopped"
+      },
+      {
+        "id": "cede15d7-1255-4101-bb17-3a41e6d37647",
+        "name": "Tahini",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": null
+      },
+      {
+        "id": "c4a6aa39-b1e3-4aca-9562-6b311d74c52f",
+        "name": "Lemon juice",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "d7b6f42a-0131-41d0-8d10-4a9bccb54359",
+        "name": "Avocado",
+        "quantity": 1,
+        "unit": "ripe",
+        "notes": "sliced"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Cook quinoa according to package directions",
+        "durationMinutes": 15
+      },
+      {
+        "stepNumber": 2,
+        "description": "Roast sweet potato cubes at 400\u00b0F for 25 minutes",
+        "durationMinutes": 25
+      },
+      {
+        "stepNumber": 3,
+        "description": "Toss chickpeas with spices and roast with sweet potato",
+        "durationMinutes": null
+      },
+      {
+        "stepNumber": 4,
+        "description": "Massage kale with olive oil until softened",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 5,
+        "description": "Whisk tahini with lemon juice and water for dressing",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 6,
+        "description": "Assemble bowl with quinoa, vegetables, and tahini drizzle",
+        "durationMinutes": 5
+      }
+    ],
+    "tags": [
+      "healthy",
+      "vegan",
+      "lunch",
+      "meal prep"
+    ],
+    "createdAt": "2026-02-16T11:00:00Z",
+    "updatedAt": "2026-02-21T12:30:00Z"
+  },
+  {
+    "id": "69657851-a8b6-4fa0-b9bf-7e34353b657d",
+    "title": "Beef Stir Fry",
+    "description": "Quick Asian-style beef and vegetable stir fry with soy sauce",
+    "imageName": "fork.knife",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 12,
+    "dietary": {
+      "isVegetarian": false,
+      "isVegan": false,
+      "isGlutenFree": false,
+      "isDairyFree": true
+    },
+    "ingredients": [
+      {
+        "id": "080672b5-fb9a-4798-89c5-68e9ca28507b",
+        "name": "Beef sirloin",
+        "quantity": 500,
+        "unit": "grams",
+        "notes": "thinly sliced"
+      },
+      {
+        "id": "fce73528-569e-4a74-a425-e00aa055fd91",
+        "name": "Broccoli florets",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": null
+      },
+      {
+        "id": "61a39c69-a500-404f-80e1-b192082b818e",
+        "name": "Bell pepper",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "sliced"
+      },
+      {
+        "id": "453f1e91-9a29-4c63-8f9b-f9a246184833",
+        "name": "Soy sauce",
+        "quantity": 3,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "b8afd693-6dcc-4040-8c1c-c34967b6b428",
+        "name": "Ginger",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": "grated"
+      },
+      {
+        "id": "53eb5353-66a5-4af5-876c-e6b92abeb1cc",
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "cloves",
+        "notes": "minced"
+      },
+      {
+        "id": "a64c01d7-1494-4353-89be-e2cf23732487",
+        "name": "Cornstarch",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": "for thickening"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Marinate beef with soy sauce and cornstarch for 10 minutes",
+        "durationMinutes": 10
+      },
+      {
+        "stepNumber": 2,
+        "description": "Heat wok over high heat, stir-fry beef until browned",
+        "durationMinutes": 4
+      },
+      {
+        "stepNumber": 3,
+        "description": "Remove beef, stir-fry vegetables with ginger and garlic",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 4,
+        "description": "Return beef to wok with remaining soy sauce",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 5,
+        "description": "Toss everything together for 1 minute",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 6,
+        "description": "Serve hot over steamed rice or noodles",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "asian",
+      "quick",
+      "dinner",
+      "protein-rich"
+    ],
+    "createdAt": "2026-02-17T19:00:00Z",
+    "updatedAt": "2026-02-24T19:30:00Z"
+  },
+  {
+    "id": "9164f2ef-ef73-48ce-8e2a-79c5c935018e",
+    "title": "Mushroom Risotto",
+    "description": "Creamy Italian rice dish with porcini mushrooms and parmesan",
+    "imageName": "fork.knife",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "b7072cb4-bfbf-4289-af37-7bfda50bae5b",
+        "name": "Arborio rice",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": null
+      },
+      {
+        "id": "e3cdc871-6e63-4e0d-b1a9-80d2e2918334",
+        "name": "Mixed mushrooms",
+        "quantity": 300,
+        "unit": "grams",
+        "notes": "sliced"
+      },
+      {
+        "id": "92dd858b-5e5c-4d89-8609-7d76d530c327",
+        "name": "Vegetable stock",
+        "quantity": 5,
+        "unit": "cups",
+        "notes": "kept warm"
+      },
+      {
+        "id": "01903af9-30a4-4e8a-9bbe-0d3855b43d24",
+        "name": "White wine",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "dry"
+      },
+      {
+        "id": "8e73ebb9-8c40-4f16-a61f-65d546f5bfce",
+        "name": "Parmesan cheese",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "id": "90097242-fae1-430d-83b1-841b7fc0b3f0",
+        "name": "Butter",
+        "quantity": 3,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "891c4bc8-14f3-407b-b5dc-0b0f03536208",
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "small",
+        "notes": "finely chopped"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Saut\u00e9 onion in butter until translucent",
+        "durationMinutes": 4
+      },
+      {
+        "stepNumber": 2,
+        "description": "Add mushrooms and cook until golden",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 3,
+        "description": "Stir in rice, toast for 2 minutes",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 4,
+        "description": "Add wine, stir until absorbed",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 5,
+        "description": "Add stock one ladle at a time, stirring constantly",
+        "durationMinutes": 20
+      },
+      {
+        "stepNumber": 6,
+        "description": "Finish with butter and parmesan, season to taste",
+        "durationMinutes": 2
+      }
+    ],
+    "tags": [
+      "italian",
+      "comfort food",
+      "dinner",
+      "special occasion"
+    ],
+    "createdAt": "2026-02-19T20:15:00Z",
+    "updatedAt": "2026-02-25T21:00:00Z"
+  },
+  {
+    "id": "b014ac6f-1012-40d0-8ca9-6555b2b460c7",
+    "title": "Banana Pancakes",
+    "description": "Fluffy breakfast pancakes with mashed banana and maple syrup",
+    "imageName": "sunrise",
+    "servings": 3,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": false,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "b7750301-80ad-49c9-8d6c-a29ce6a7e2c6",
+        "name": "All-purpose flour",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": null
+      },
+      {
+        "id": "c22940dc-ffb0-4fc3-a518-22b199ea144b",
+        "name": "Ripe bananas",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "mashed"
+      },
+      {
+        "id": "67d429cc-0b37-4904-8f76-f48d57685408",
+        "name": "Milk",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": null
+      },
+      {
+        "id": "ad87fa76-3140-477c-9886-c52b0a9d313b",
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "large",
+        "notes": null
+      },
+      {
+        "id": "dfe71d02-f268-47af-804a-eda30f552def",
+        "name": "Baking powder",
+        "quantity": 2,
+        "unit": "teaspoons",
+        "notes": null
+      },
+      {
+        "id": "578a2e7a-6def-4633-ac96-30552c66ef4f",
+        "name": "Vanilla extract",
+        "quantity": 1,
+        "unit": "teaspoon",
+        "notes": null
+      },
+      {
+        "id": "1454cfe0-b5b2-4375-8fdf-6494f5b8d7aa",
+        "name": "Maple syrup",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for serving"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Mix flour, baking powder, and pinch of salt in a bowl",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 2,
+        "description": "Whisk together mashed bananas, milk, eggs, and vanilla",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 3,
+        "description": "Combine wet and dry ingredients until just mixed",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 4,
+        "description": "Heat griddle to medium heat, lightly grease",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 5,
+        "description": "Pour 1/4 cup batter per pancake, cook until bubbles form",
+        "durationMinutes": 3
+      },
+      {
+        "stepNumber": 6,
+        "description": "Flip and cook for another 2 minutes, serve with maple syrup",
+        "durationMinutes": 2
+      }
+    ],
+    "tags": [
+      "breakfast",
+      "pancakes",
+      "quick",
+      "family-friendly"
+    ],
+    "createdAt": "2026-02-20T07:30:00Z",
+    "updatedAt": "2026-02-26T08:00:00Z"
+  },
+  {
+    "id": "52878c90-a5fc-4dab-97c2-866f086f5a22",
+    "title": "Caprese Salad",
+    "description": "Simple Italian salad with tomatoes, mozzarella, and fresh basil",
+    "imageName": "leaf",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": false,
+      "isGlutenFree": true,
+      "isDairyFree": false
+    },
+    "ingredients": [
+      {
+        "id": "52b05be6-4016-4f54-9738-3e888e51b763",
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "large",
+        "notes": "ripe, sliced"
+      },
+      {
+        "id": "3bbc445e-ff78-43d0-854b-43fca5fb3d02",
+        "name": "Fresh mozzarella",
+        "quantity": 250,
+        "unit": "grams",
+        "notes": "sliced"
+      },
+      {
+        "id": "5f75cf7e-1f75-4b7a-91ce-81f6bf57bdba",
+        "name": "Fresh basil leaves",
+        "quantity": 15,
+        "unit": "leaves",
+        "notes": null
+      },
+      {
+        "id": "4d79b79d-8a7e-447b-bfba-b4a9b75b0292",
+        "name": "Extra virgin olive oil",
+        "quantity": 3,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "0c2cd791-3456-4d04-9f79-046b0d68e5a7",
+        "name": "Balsamic glaze",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Arrange alternating slices of tomato and mozzarella on a platter",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Tuck basil leaves between the slices",
+        "durationMinutes": 2
+      },
+      {
+        "stepNumber": 3,
+        "description": "Drizzle with olive oil and balsamic glaze",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 4,
+        "description": "Season with sea salt and freshly ground black pepper",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 5,
+        "description": "Let sit for 5 minutes before serving to allow flavors to meld",
+        "durationMinutes": 5
+      }
+    ],
+    "tags": [
+      "salad",
+      "italian",
+      "quick",
+      "fresh"
+    ],
+    "createdAt": "2026-02-22T13:00:00Z",
+    "updatedAt": "2026-02-27T14:00:00Z"
+  },
+  {
+    "id": "4064db7c-653e-4147-9a73-d7e549c895ab",
+    "title": "Vegetable Curry",
+    "description": "Aromatic Indian curry with mixed vegetables and coconut milk",
+    "imageName": "flame",
+    "servings": 6,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 30,
+    "dietary": {
+      "isVegetarian": true,
+      "isVegan": true,
+      "isGlutenFree": true,
+      "isDairyFree": true
+    },
+    "ingredients": [
+      {
+        "id": "4a68481b-e455-498e-9ba1-188598e2bc59",
+        "name": "Mixed vegetables",
+        "quantity": 4,
+        "unit": "cups",
+        "notes": "cauliflower, carrots, peas"
+      },
+      {
+        "id": "f57d285e-1c67-42f1-b5db-cb502f0279bb",
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "can",
+        "notes": "14 oz, full-fat"
+      },
+      {
+        "id": "ec812114-9c83-4b10-b713-e9210e82324d",
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "large",
+        "notes": "diced"
+      },
+      {
+        "id": "2c7087a6-deac-4888-ae21-24d6c1b064c1",
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "chopped"
+      },
+      {
+        "id": "0022426e-4894-4ca4-907d-f5d92f74a184",
+        "name": "Curry powder",
+        "quantity": 2,
+        "unit": "tablespoons",
+        "notes": null
+      },
+      {
+        "id": "8029b208-d001-4ec6-9db8-16891054db5f",
+        "name": "Ginger-garlic paste",
+        "quantity": 1,
+        "unit": "tablespoon",
+        "notes": null
+      },
+      {
+        "id": "6dc78e8d-1940-4def-9c08-53e85bac69a5",
+        "name": "Fresh cilantro",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "for garnish"
+      }
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "description": "Saut\u00e9 onion until golden, add ginger-garlic paste",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 2,
+        "description": "Add curry powder and cook for 1 minute until fragrant",
+        "durationMinutes": 1
+      },
+      {
+        "stepNumber": 3,
+        "description": "Stir in tomatoes and cook until they break down",
+        "durationMinutes": 7
+      },
+      {
+        "stepNumber": 4,
+        "description": "Add vegetables and coconut milk, bring to simmer",
+        "durationMinutes": 5
+      },
+      {
+        "stepNumber": 5,
+        "description": "Cover and cook until vegetables are tender",
+        "durationMinutes": 15
+      },
+      {
+        "stepNumber": 6,
+        "description": "Garnish with cilantro, serve with rice or naan",
+        "durationMinutes": null
+      }
+    ],
+    "tags": [
+      "indian",
+      "curry",
+      "vegan",
+      "dinner"
+    ],
+    "createdAt": "2026-02-23T18:30:00Z",
+    "updatedAt": "2026-02-28T19:00:00Z"
+  }
+]

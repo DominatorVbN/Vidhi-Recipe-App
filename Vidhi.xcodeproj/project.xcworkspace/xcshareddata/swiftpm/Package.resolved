@@ -1,0 +1,15 @@
+{
+  "originHash" : "11701d75a3033fe566a88e39244e8dc23b35ae71f7bcbd6c55c05ea4b085b0e5",
+  "pins" : [
+    {
+      "identity" : "elegantapi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/DominatorVbN/ElegantAPI",
+      "state" : {
+        "revision" : "3868eb95e5f60493d4624099416ebd563854ab9c",
+        "version" : "1.0.1"
+      }
+    }
+  ],
+  "version" : 3
+}
